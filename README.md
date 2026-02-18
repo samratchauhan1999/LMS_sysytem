@@ -1,1 +1,1 @@
-# LMS_sysytem
+# LMS_system
